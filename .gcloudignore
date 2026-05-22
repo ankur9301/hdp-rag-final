@@ -1,0 +1,19 @@
+.env
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+*.log
+
+venv/
+.venv/
+node_modules/
+demo-frontend-chat-system/
+
+scraped_final_www_preeclampsia_org/
+scraped_final_acog_womens_health/
+scraped_final_www_acog_org/
+
+# Keep chroma_db_dual/ in the Cloud Run source upload.
+# The Dockerfile copies it into /app/src/chroma_db_dual.

@@ -1,0 +1,252 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid #d1d5db;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sidebar-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.sidebar-user {
+  font-weight: 700;
+}
+
+.new-chat-button,
+.composer button,
+.login-card button {
+  width: 100%;
+  border: none;
+  background: #111827;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.secondary-button {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.session-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.session-item.active {
+  border-color: #111827;
+  background: #e5e7eb;
+}
+
+.session-title {
+  font-weight: 600;
+}
+
+.session-meta {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.chat-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #d1d5db;
+  background: #ffffff;
+}
+
+.chat-header h2 {
+  margin: 0 0 6px 0;
+}
+
+.chat-subtitle {
+  font-size: 12px;
+  color: #6b7280;
+  word-break: break-all;
+}
+
+.message-list {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  max-width: 780px;
+  margin-bottom: 14px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+
+.message.user {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+.message.assistant {
+  background: #ffffff;
+}
+
+.message-role {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.message-content {
+  white-space: pre-wrap;
+  line-height: 1.45;
+}
+
+.message-time {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: 1px solid #d1d5db;
+  background: #ffffff;
+}
+
+.composer input,
+.login-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.composer button {
+  width: 120px;
+}
+
+.context-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 42px;
+  padding: 0 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  color: #374151;
+  font-size: 13px;
+  white-space: nowrap;
+  background: #f9fafb;
+}
+
+.context-toggle input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(480px, 100%);
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.login-card h1 {
+  margin-top: 0;
+}
+
+.create-user-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.demo-users {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.empty-state {
+  color: #6b7280;
+  padding: 16px 0;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #d1d5db;
+  }
+}
